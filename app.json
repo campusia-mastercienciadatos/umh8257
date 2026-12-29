@@ -1,0 +1,91 @@
+{
+ "codigo": "8257",
+ "version": "1.0.0",
+ "asignatura": {
+  "es": "Técnicas para la visualización de los datos",
+  "en": "Data visualization techniques",
+  "pt": "Técnicas de visualização de dados"
+ },
+ "title": {
+  "es": "umh8257 · Técnicas para la visualización de los datos",
+  "en": "umh8257 · Data visualization techniques",
+  "pt": "umh8257 · Técnicas de visualização de dados"
+ },
+ "eyebrow": {
+  "es": "UMH 8257 · Máster Universitario en Estadística Computacional y Ciencia de Datos para la Toma de Decisiones",
+  "en": "UMH 8257 · Master's Degree in Computational Statistics and Data Science for Decision Making",
+  "pt": "UMH 8257 · Mestrado Universitário em Estatística Computacional e Ciência de Dados para a Tomada de Decisões"
+ },
+ "h1": {
+  "es": "Ver los datos <em>antes de creerlos</em>",
+  "en": "See the data <em>before believing them</em>",
+  "pt": "Ver os dados <em>antes de acreditar neles</em>"
+ },
+ "lede": {
+  "es": "Ocho laboratorios de visualización con el código de R a la vista: construye gráficos por capas, mide tu propio ojo, cambia la anchura de un histograma, mira qué esconde una caja, elige colores que todo el mundo distinga, quita lo que sobra y destapa nubes de puntos. Primero predices, luego lo compruebas y después practicas con retos corregidos por código. Funciona sin clave de IA.",
+  "en": "Eight visualisation labs with the R code in view: build charts in layers, measure your own eye, change the width of a histogram, see what a box plot hides, choose colours everyone can tell apart, remove what is superfluous and uncover clouds of points. First you predict, then you check, and then you practise with challenges marked by code. Works without an AI key.",
+  "pt": "Oito laboratórios de visualização com o código de R à vista: construa gráficos por camadas, meça o seu próprio olho, mude a largura de um histograma, veja o que esconde uma caixa, escolha cores que toda a gente distinga, tire o que sobra e destape nuvens de pontos. Primeiro prevê, depois comprova e a seguir pratica com desafios corrigidos por código. Funciona sem chave de IA."
+ },
+ "que": {
+  "es": "Ocho laboratorios interactivos de apoyo a Técnicas para la visualización de los datos (UMH 8257): gráficos básicos, formato y gráficos avanzados, con el código de ggplot2 equivalente.",
+  "en": "Eight interactive labs supporting Data visualization techniques (UMH 8257): basic charts, formatting and advanced charts, with the equivalent ggplot2 code.",
+  "pt": "Oito laboratórios interativos de apoio a Técnicas para a visualização dos dados (UMH 8257): gráficos básicos, formato e gráficos avançados, com o código de ggplot2 equivalente."
+ },
+ "modelo": {
+  "es": "Todos los datos son inventados. La simulación de daltonismo es un modelo aproximado y no representa a cada persona.",
+  "en": "All data are invented. The colour-blindness simulation is an approximate model and does not represent every person.",
+  "pt": "Todos os dados são inventados. A simulação de daltonismo é um modelo aproximado e não representa cada pessoa."
+ },
+ "tutor": "Pregunta qué se quiere comparar y a quién se le enseña el gráfico antes de hablar de formato.",
+ "desc": {
+  "es": "Gráficos por capas, percepción, histogramas, cajas, color, formato y escalas en R.",
+  "en": "Layered charts, perception, histograms, box plots, colour, formatting and scales in R.",
+  "pt": "Gráficos por camadas, perceção, histogramas, caixas, cor, formato e escalas em R."
+ },
+ "icono": "chart",
+ "autores": [
+  {
+   "nombre": "Fernando",
+   "apellidos": "Borrás Rocher",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0002-5519-4573"
+  },
+  {
+   "nombre": "Marina",
+   "apellidos": "Leal Palazón",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0001-7993-3695"
+  },
+  {
+   "nombre": "Sofía",
+   "apellidos": "Rodríguez Ballesteros",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0001-9755-9684"
+  }
+ ],
+ "guia": {
+  "ra_es": [
+   "El estudiantado conocerá herramientas para el análisis visual de datos.",
+   "El estudiantado sintetizará la información a través de representaciones gráficas.",
+   "El estudiantado conocerá gráficos básicos y avanzados.",
+   "El estudiantado representará gráficos básico y avanzados, y los formateará en el software R."
+  ],
+  "ra_en": [
+   "Students will learn tools for the visual analysis of data.",
+   "Students will synthesise information through graphical representations.",
+   "Students will be introduced to basic and advanced graphics.",
+   "Students will plot basic and advanced graphs and format them in R software."
+  ],
+  "ud_es": [
+   "Gráficos básicos en R",
+   "Formato de gráficos",
+   "Gráficos Avanzados"
+  ],
+  "ud_en": [
+   "Basic charts in R",
+   "Graphics format",
+   "Advanced Graphics"
+  ],
+  "val": "16/06/2026"
+ }
+}
